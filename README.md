@@ -1,4 +1,4 @@
-# 👋 Hey, I'm PEPEtrue!
+# 👋 Hey, I'm PEPEgti!
 
 ### 💻 Developer | Programmer | Tech Enthusiast
 
